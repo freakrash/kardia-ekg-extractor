@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.0",
+  "record_id": "20260930_ac0c278252",
+  "patient_id": null,
+  "patient_ref": "a1fe81a9c25556e2",
+  "source": {
+    "filename": "ecg-20260930-081500_SYNTHETIC.pdf",
+    "sha256": "ac0c278252895009d685f0708e9020429d295ff9b39c34acbf7fb5f74dcee4db",
+    "pages": 11,
+    "extraction": "vector",
+    "calibration": {
+      "units": "pt",
+      "units_per_mm": 2.83,
+      "units_per_s": 70.87,
+      "units_per_mv": 28.35,
+      "method": "physical scale (25 mm/s, 10 mm/mV at 72 pt/in)",
+      "paper_speed_mm_s": 25.0,
+      "gain_mm_mv": 10.0,
+      "recovered_duration_s": 299.87,
+      "stated_duration_s": 300
+    },
+    "leads_found": [
+      "I"
+    ]
+  },
+  "kardia_report": {
+    "heart_rate_bpm": 72,
+    "duration_s": 300,
+    "duration_minutes_only": false,
+    "determination": "Sinus Rhythm with PVCs",
+    "device": "KardiaMobile",
+    "paper_speed_mm_s": 25.0,
+    "gain_mm_mv": 10.0,
+    "mains_filter_hz": 60,
+    "enhanced_filter": true,
+    "analysis_lead_stated": null,
+    "recorded_at_text": "Sep 30, 2026 at 8:15 AM",
+    "recorded_at_from_filename": "2026-09-30T08:15:00",
+    "tags": [
+      "Sitting"
+    ],
+    "age_years": 64,
+    "sex": "Male"
+  },
+  "analysis": {
+    "duration_s": 300.0,
+    "fs_hz": 500.0,
+    "flags": [
+      "many_excluded_intervals"
+    ],
+    "polarity": "normal",
+    "heart_rate": {
+      "n_beats": 360,
+      "mean_bpm": 72.24,
+      "median_bpm": 72.12,
+      "min_bpm": 51.41,
+      "max_bpm": 118.32,
+      "first_30s_bpm": 72.84,
+      "kardia_reported_bpm": 72,
+      "difference_vs_kardia_bpm": 0.84
+    },
+    "hrv": {
+      "n_nn": 300,
+      "n_successive_pairs": 270,
+      "mean_nn_ms": 831.71,
+      "sdnn_ms": 31.58,
+      "cvnn_pct": 3.8,
+      "hr_from_nn_bpm": 72.14,
+      "rmssd_ms": 33.95,
+      "ln_rmssd": 3.52,
+      "sdsd_ms": 33.86,
+      "pnn50_pct": 13.33,
+      "pnn20_pct": 62.59,
+      "sd1_ms": 23.94,
+      "sd2_ms": 37.71,
+      "window_s": 298.18,
+      "excluded_intervals_pct": 16.43,
+      "reliability": "standard short-term (>= 4 min)",
+      "frequency_domain": {
+        "window_s": 297.3,
+        "vlf_ms2": 5.95,
+        "lf_ms2": 281.67,
+        "hf_ms2": 448.82,
+        "total_power_ms2": 736.44,
+        "lf_nu": 38.56,
+        "hf_nu": 61.44,
+        "lf_hf_ratio": 0.63,
+        "method": "Welch PSD of 4 Hz cubic-spline NN tachogram (ectopics interpolated)"
+      }
+    },
+    "qt": {
+      "qt_ms": 381.97,
+      "flags": [],
+      "rr_ms": 832.31,
+      "qrs_duration_ms": 93.55,
+      "qtc_ms": {
+        "fridericia": 406.07,
+        "bazett": 418.69,
+        "framingham": 407.8,
+        "hodges": 403.13
+      },
+      "primary_qtc": "fridericia",
+      "t_wave_amplitude_mv": 0.29,
+      "qrs_amplitude_mv": 1.15,
+      "beats_used": 270,
+      "t_end_method": "tangent",
+      "template_noise_rms_mv": 0.02,
+      "per_beat": {
+        "n": 270,
+        "median_qt_ms": 390.76,
+        "iqr_qt_ms": [
+          386.39,
+          394.79
+        ],
+        "sd_qt_ms": 6.37
+      }
+    },
+    "beats": {
+      "low_template_correlation": 30,
+      "noise_detections_removed": 0
+    },
+    "windows": {
+      "first_10s": {
+        "t_start_s": 0.0,
+        "t_end_s": 10.0,
+        "mean_rr_ms": 826.92,
+        "n_intervals": 10,
+        "t_wave_amplitude_mv": 0.29,
+        "n_beats_t": 9
+      },
+      "last_10s": {
+        "t_start_s": 290.0,
+        "t_end_s": 300.0,
+        "mean_rr_ms": 835.13,
+        "n_intervals": 10,
+        "t_wave_amplitude_mv": 0.29,
+        "n_beats_t": 9
+      }
+    },
+    "lead": "I",
+    "native_sampling_hz": 300.28
+  },
+  "warnings": [],
+  "processing": {
+    "software": "kardia_extract 1.1.0",
+    "processed_at": "2026-10-06T00:28:56Z"
+  },
+  "disclaimer": "Automated measurements for clinician review. Not an interpretation or diagnosis.",
+  "status": "processed",
+  "outputs": {
+    "json": "20260930_ac0c278252/result.json",
+    "waveform_csv": "20260930_ac0c278252/ecg_lead_I.csv",
+    "beats_csv": "20260930_ac0c278252/beats.csv",
+    "qa_plot": "20260930_ac0c278252/qa_plot.png"
+  }
+}
