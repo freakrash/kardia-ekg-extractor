@@ -39,6 +39,8 @@ python -m unittest discover -s tests -v           # 23 unit tests
 python tools/validate_detector.py                 # detector stress benchmark, ~2 min
 ```
 
+The same 23 tests run in GitHub Actions on every push and pull request (`.github/workflows/tests.yml`, Python 3.11, `requirements.txt` only). They use synthetic ECGs and PDFs, so no real recordings are needed.
+
 `process` and `batch` print a table, stated vs recovered duration, Kardia's printed HR vs the recomputed HR over the same first 30 s, HR over the full recording, RMSSD, SDNN, QT, QTcF and flags, and write a folder per recording.
 
 ## 3. E-mail set-up (server)
